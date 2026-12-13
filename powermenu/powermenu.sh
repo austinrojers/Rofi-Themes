@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 
-theme="/mnt/My_Data/Customisations/Rofi_themes/powermenus/style.rasi"
+theme="/mnt/My_Data/Customisations/Rofi_themes/powermenu/style.rasi"
 rofi_cmd=(rofi -dmenu -no-custom -no-config -theme "$theme")
 
 # Zero-fork uptime formatting matching `uptime -p`
@@ -42,7 +42,7 @@ lock_session() {
 confirm_exit() {
     local choice
     choice="$(printf '%s\n' "$yes" "$no" | "${rofi_cmd[@]}" \
-        -mesg 'Are you sure?' \
+        -mesg "Are you sure you want to $1?" \
         -u 0 \
         -theme-str '
             mainbox { children: [ "dummy-top", "message", "listview", "dummy-bottom" ]; }
@@ -61,24 +61,27 @@ chosen="$(printf '%s\n' "$lock" "$suspend" "$logout" "$reboot" "$shutdown" | \
         -u 3,4)"
 
 [[ -z "$chosen" ]] && exit 0
-[[ "$chosen" != "$lock" ]] && ! confirm_exit && exit 0
 
 case "$chosen" in
     "$lock")
         lock_session
         ;;
     "$suspend")
+        confirm_exit "suspend" || exit 0
         playerctl -a pause 2>/dev/null
         lock_session
         systemctl suspend
         ;;
     "$logout")
+        confirm_exit "logout" || exit 0
         exec niri msg action quit --skip-confirmation
         ;;
     "$reboot")
+        confirm_exit "restart" || exit 0
         exec systemctl reboot
         ;;
     "$shutdown")
+        confirm_exit "shutdown" || exit 0
         exec systemctl poweroff
         ;;
 esac
