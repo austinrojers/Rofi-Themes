@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 
-dir="/mnt/My_Data/Customisations/Rofi_themes/launcher"
+dir="/mnt/My_Data/Customisations/Rofi_themes/launchers"
 theme="style"
 
 rofi_args=(

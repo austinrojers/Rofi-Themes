@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 
-theme="/mnt/My_Data/Customisations/Rofi_themes/powermenu/style.rasi"
+theme="/mnt/My_Data/Customisations/Rofi_themes/powermenus/style.rasi"
 rofi_cmd=(rofi -dmenu -no-custom -no-config -theme "$theme")
 
 # Zero-fork uptime formatting matching `uptime -p`
