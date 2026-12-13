@@ -1,14 +1,19 @@
 # Rofi Themes
 
-Minimal, glassmorphic themes for [Rofi](https://github.com/davatorium/rofi).
+Minimal, glassmorphic theme suite for [Rofi](https://github.com/davatorium/rofi).
 
 ## Previews
 
 ### App Launcher
-![App Launcher](assets/launcher.png)
+X11/XWayland window: 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/fd4ba6f4-a98b-4646-a197-58fc84925f95" />
+
+Wayland layer-shell:
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/fc96d66c-42e0-4fb0-8406-3ef21808e6f5" />
 
 ### Power Menu
-![Power Menu](assets/powermenu.png)
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/18cd28ed-ca48-4bfe-86f9-1a42fa8de2e9" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/0918bde7-e3c8-4fa0-a3b8-daefa9e61050" />
 
 ## What's Included
 
