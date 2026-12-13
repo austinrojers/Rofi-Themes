@@ -1,0 +1,123 @@
+/**
+ * Author : Austin Rojers
+ * Rofi Theme File (Glassmorphic Capsules Power Menu)
+ * Rofi Version: 2.1.2
+ **/
+
+configuration {
+    show-icons:                  false;
+    hover-select:                true;
+    me-select-entry:             "";
+    me-accept-entry:             "MousePrimary";
+
+    /* Horizontal grid arrow navigation */
+    kb-move-char-back:           "";
+    kb-move-char-forward:        "";
+    kb-row-left:                 "Left";
+    kb-row-right:                "Right";
+}
+
+* {
+    bg-overlay:                  rgba(11, 13, 19, 0.65);
+    glass-fill:                  rgba(255, 255, 255, 0.07);
+    glass-pill:                  rgba(255, 255, 255, 0.05);
+    glass-active:                rgba(255, 255, 255, 0.17);
+    border-subtle:               rgba(255, 255, 255, 0.11);
+    border-active:               rgba(147, 197, 253, 0.42);
+    border-urgent:               rgba(248, 113, 113, 0.45);
+    fg-primary:                  #f4f6fb;
+    fg-muted:                    rgba(244, 246, 251, 0.74);
+    fg-active:                   #ffffff;
+
+    background-color:            transparent;
+}
+
+window {
+    transparency:                "real";
+    fullscreen:                  true;
+    cursor:                      "default";
+    background-color:            @bg-overlay;
+}
+
+mainbox {
+    spacing:                     44px;
+    children:                    [ "dummy-top", "inputbar", "listview", "message", "dummy-bottom" ];
+}
+
+dummy-top,
+dummy-bottom,
+spacer-left,
+spacer-right {
+    expand:                      true;
+}
+
+inputbar {
+    expand:                      false;
+    children:                    [ "spacer-left", "prompt", "spacer-right" ];
+}
+
+prompt {
+    font:                        "Inter Bold 36";
+    text-color:                  @fg-primary;
+}
+
+listview {
+    expand:                      false;
+    layout:                      vertical;
+    columns:                     5;
+    lines:                       1;
+    cycle:                       true;
+    fixed-height:                true;
+    fixed-columns:               true;
+    margin:                      0px 28%;
+    spacing:                     36px;
+}
+
+element {
+    children:                    [ "element-text" ];
+    padding:                     44px 12px 44px 0px;
+    border:                      1px solid;
+    border-radius:               100%;
+    border-color:                @border-subtle;
+    background-color:            @glass-fill;
+    text-color:                  @fg-muted;
+    cursor:                      pointer;
+}
+
+element selected.normal,
+element selected.active,
+element selected.urgent {
+    border-color:                @border-active;
+    background-color:            @glass-active;
+    text-color:                  @fg-active;
+}
+
+element selected.urgent {
+    border-color:                @border-urgent;
+}
+
+element-text {
+    font:                        "Symbols Nerd Font Mono, Symbols Nerd Font 34";
+    text-color:                  inherit;
+    expand:                      true;
+    horizontal-align:            0.5;
+    vertical-align:              0.5;
+}
+
+message {
+    expand:                      false;
+    margin:                      0px 40%;
+    padding:                     8px 16px;
+    border:                      1px solid;
+    border-radius:               999px;
+    border-color:                @border-subtle;
+    background-color:            @glass-pill;
+    text-color:                  @fg-muted;
+}
+
+textbox {
+    font:                        "Inter 12";
+    text-color:                  inherit;
+    vertical-align:              0.5;
+    horizontal-align:            0.5;
+}

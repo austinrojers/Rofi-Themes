@@ -1,0 +1,176 @@
+/**
+ * Author : Austin Rojers
+ * Rofi Theme File (Wayland Layer 540px / XWayland 675px Override)
+ * Rofi Version: 2.1.2
+ **/
+
+/*****----- Configuration -----*****/
+configuration {
+  modi:                       "drun,filebrowser";
+  display-drun:               "Apps";
+  display-filebrowser:        "Files";
+  show-icons:                 true;
+  drun-use-desktop-cache:     true;
+  font:                       "Inter 11";
+  drun-display-format:        "<span weight='bold'>{name}</span>  <span size='small' alpha='55%'>{generic}</span>";
+  hover-select:               true;
+
+  /* Custom Keybindings & Mouse Actions */
+  kb-mode-next:               "Tab";
+  kb-mode-previous:           "ISO_Left_Tab";
+  kb-element-next:            "Control+Tab";
+  kb-element-prev:            "Control+ISO_Left_Tab";
+  kb-row-up:                  "Up";
+  kb-row-down:                "Down";
+  kb-accept-entry:            "Return";
+  me-select-entry:            "";
+  me-accept-entry:            "MousePrimary";
+}
+
+/*****----- Theme Tokens -----*****/
+* {
+  bg-window:                  rgba(16, 18, 24, 0.56);
+  glass-surface:              rgba(255, 255, 255, 0.06);
+  glass-active:               rgba(255, 255, 255, 0.12);
+  glass-tab:                  rgba(255, 255, 255, 0.14);
+  glass-pill:                 rgba(0, 0, 0, 0.25);
+  border-window:              rgba(255, 255, 255, 0.14);
+  border-subtle:              rgba(255, 255, 255, 0.10);
+  border-active:              rgba(255, 255, 255, 0.18);
+  border-error:               rgba(255, 255, 255, 0.15);
+  fg-primary:                 #f4f6fb;
+  fg-entry:                   rgba(244, 246, 251, 0.88);
+  fg-tab:                     rgba(244, 246, 251, 0.65);
+  fg-muted:                   rgba(244, 246, 251, 0.55);
+  fg-dim:                     rgba(244, 246, 251, 0.45);
+  fg-active:                  #ffffff;
+
+  background-color:           transparent;
+}
+
+/*****----- Main Window -----*****/
+window {
+  transparency:               "real";
+  location:                   center;
+  width:                      540px;
+  border:                     1px solid;
+  border-radius:              28px;
+  border-color:               @border-window;
+  background-color:           @bg-window;
+  cursor:                     "default";
+}
+
+/*****----- Main Box -----*****/
+mainbox {
+  spacing:                    15px;
+  padding:                    20px;
+  children:                   [ "inputbar", "listview" ];
+}
+
+/*****----- Inputbar (Search + Inline Mode Switcher) -----*****/
+inputbar {
+  spacing:                    12px;
+  padding:                    10px 12px 10px 18px;
+  border:                     1px solid;
+  border-radius:              18px;
+  border-color:               @border-subtle;
+  background-color:           @glass-surface;
+  text-color:                 @fg-primary;
+  children:                   [ "textbox-icon", "entry", "mode-switcher" ];
+}
+
+textbox-icon {
+  expand:                     false;
+  content:                    "⌕";
+  font:                       "Inter 17";
+  padding:                    0px 2px 2px 0px;
+  text-color:                 @fg-muted;
+  vertical-align:             0.5;
+}
+
+entry {
+  text-color:                 inherit;
+  cursor:                     text;
+  vertical-align:             0.5;
+  placeholder:                "Search apps & files...";
+  placeholder-color:          @fg-dim;
+}
+
+/*****----- Inline Mode Switcher -----*****/
+mode-switcher {
+  expand:                     false;
+  width:                      158px;
+  spacing:                    5px;
+  padding:                    4px;
+  border-radius:              20px;
+  background-color:           @glass-pill;
+  text-color:                 @fg-tab;
+}
+
+button {
+  padding:                    6px 10px;
+  border-radius:              20px;
+  text-color:                 inherit;
+  cursor:                     pointer;
+  font:                       "Inter Bold 9.5";
+}
+
+button selected {
+  background-color:           @glass-tab;
+  text-color:                 @fg-active;
+}
+
+/*****----- Listview -----*****/
+listview {
+  lines:                      6;
+  scrollbar:                  false;
+  fixed-height:               true;
+  spacing:                    5px;
+  text-color:                 @fg-primary;
+  cursor:                     "default";
+}
+
+/*****----- Elements -----*****/
+element {
+  spacing:                    18px;
+  padding:                    12px 18px;
+  border:                     1px solid;
+  border-radius:              16px;
+  border-color:               transparent;
+  text-color:                 @fg-entry;
+  cursor:                     pointer;
+}
+
+element selected.normal {
+  background-color:           @glass-active;
+  border-color:               @border-active;
+  text-color:                 @fg-active;
+}
+
+element-icon {
+  size:                       48px;
+}
+
+element-text {
+  text-color:                 inherit;
+  highlight:                  bold #93c5fd;
+  vertical-align:             0.5;
+  horizontal-align:           0.0;
+}
+
+/*****----- Message -----*****/
+error-message {
+  padding:                    18px;
+  border:                     1px solid;
+  border-radius:              15px;
+  border-color:               @border-error;
+  background-color:           @glass-surface;
+  text-color:                 @fg-primary;
+}
+
+textbox {
+  text-color:                 @fg-primary;
+  vertical-align:             0.5;
+  horizontal-align:           0.0;
+  font:                       "Inter Bold 10.5";
+}
