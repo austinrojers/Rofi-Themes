@@ -5,6 +5,7 @@ Minimal, glassmorphic theme suite for [Rofi](https://github.com/davatorium/rofi)
 ## Previews
 
 ### App Launcher
+
 X11/XWayland window: 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/fd4ba6f4-a98b-4646-a197-58fc84925f95" />
 
@@ -12,10 +13,11 @@ Wayland layer-shell:
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/fc96d66c-42e0-4fb0-8406-3ef21808e6f5" />
 
 ### Power Menu
+
 Options screen:
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/18cd28ed-ca48-4bfe-86f9-1a42fa8de2e9" />
 
-Confirmation screen:
+Confirmationscreen:
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/0918bde7-e3c8-4fa0-a3b8-daefa9e61050" />
 
 ## What's Included
@@ -34,16 +36,19 @@ Confirmation screen:
 ## Usage
 
 1. Clone the repository:
+
    ```bash
    git clone [https://github.com/austinrojers/Rofi-Themes.git](https://github.com/austinrojers/Rofi-Themes.git) ~/.config/rofi
    ```
 
 2. Update the theme path at the top of `launchers/launcher.sh` and `powermenus/powermenu.sh` (and adjust the lock/logout commands for your WM if needed), then make both scripts executable:
+
    ```bash
    chmod +x ~/.config/rofi/launchers/launcher.sh ~/.config/rofi/powermenus/powermenu.sh
    ```
 
 3. Run them directly or bind them to your keyboard shortcuts:
+
    ```bash
    ~/.config/rofi/launchers/launcher.sh
    ~/.config/rofi/powermenus/powermenu.sh
