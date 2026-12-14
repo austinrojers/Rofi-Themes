@@ -61,7 +61,7 @@ rofi_args=(
 
 ## Credits
 
-- Inspired by [adi1090x/rofi](https://github.com/adi1090x/rofi) for the styles and script structure.
+Inspired by [adi1090x/rofi](https://github.com/adi1090x/rofi) for the styles and script structure.
 
 ## License
 
