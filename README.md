@@ -17,7 +17,7 @@ Wayland layer-shell:
 Options screen:
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/18cd28ed-ca48-4bfe-86f9-1a42fa8de2e9" />
 
-Confirmationscreen:
+Confirmation screen:
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/0918bde7-e3c8-4fa0-a3b8-daefa9e61050" />
 
 ## What's Included
