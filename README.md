@@ -65,4 +65,4 @@ Inspired by [adi1090x/rofi](https://github.com/adi1090x/rofi) for the styles and
 
 ## License
 
-Available under the [LICENSE](LICENSE) file in this repository.
+Distributed under the [MIT License](LICENSE). See `LICENSE` for more information.
