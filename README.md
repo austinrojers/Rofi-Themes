@@ -58,3 +58,11 @@ rofi_args=(
     -x11
 )
 ```
+
+## Credits
+
+- Inspired by [adi1090x/rofi](https://github.com/adi1090x/rofi) for the styles and script structure.
+
+## License
+
+Available under the [LICENSE](LICENSE) file in this repository.
